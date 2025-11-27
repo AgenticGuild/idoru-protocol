@@ -7,13 +7,13 @@ import (
     "github.com/yourorg/idoru_protocol/go/consts"
 )
 
-type IdoruVM struct {
+type TreaxuryVM struct {
     vm.VM
 }
 
-func New() *IdoruVM {
+func New() *TreaxuryVM {
     base := vm.New()
     base.RegisterAction(consts.ResonanceID, func() chain.Action { return &actions.ResonanceAction{} })
     base.RegisterAction(consts.BatchID, func() chain.Action { return &actions.SwarmBatch{} })
-    return &IdoruVM{VM: *base}
+    return &TreaxuryVM{VM: *base}
 } 

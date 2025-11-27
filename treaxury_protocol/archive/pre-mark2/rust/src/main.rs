@@ -3,10 +3,10 @@ use std::sync::Arc;
 use anyhow::Result;
 use idoru_protocol::core::agent::{Agent, AgentRole};
 use idoru_protocol::protocol::swarm::Swarm;
-use idoru_protocol::network::app::IdoruApp;
+use idoru_protocol::network::app::TreaxuryApp;
 
 #[derive(Parser)]
-#[command(version = "0.1.0", about = "Idoru Protocol MVP - Off-chain HPC")]
+#[command(version = "0.1.0", about = "Treaxury Protocol MVP - Off-chain HPC")]
 struct Cli {
     #[arg(long, default_value_t = 5)]
     agent_count: usize,
@@ -37,9 +37,9 @@ async fn main() -> Result<()> {
 
     if cli.gui {
         // Run with GUI
-        let app = IdoruApp::new(swarm.clone());
+        let app = TreaxuryApp::new(swarm.clone());
         let options = eframe::NativeOptions::default();
-        eframe::run_native("Idoru Protocol - Resonance Demo", options, Box::new(|_| Box::new(app)))?;
+        eframe::run_native("Treaxury Protocol - Resonance Demo", options, Box::new(|_| Box::new(app)))?;
     } else {
         // Run without GUI
         println!("Starting HPC concurrency for {} agents...", cli.agent_count);

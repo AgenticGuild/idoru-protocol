@@ -1,6 +1,6 @@
-# Idoru Protocol MVP
+# Treaxury Protocol MVP
 
-A minimal implementation of the Idoru Protocol, demonstrating HPC concurrency with Rust and on-chain finalization with Go/HyperSDK on Avalanche Subnets.
+A minimal implementation of the Treaxury Protocol, demonstrating HPC concurrency with Rust and on-chain finalization with Go/HyperSDK on Avalanche Subnets.
 
 ## Components
 
@@ -11,7 +11,7 @@ A minimal implementation of the Idoru Protocol, demonstrating HPC concurrency wi
 - Simple eGUI for debugging and visualization
 
 ### Go On-Chain (HyperSDK)
-- IdoruVM for Avalanche Subnets
+- TreaxuryVM for Avalanche Subnets
 - ResonanceAction for finalizing agent states
 - SwarmBatch action for multiple updates in one transaction
 - Simple key-value storage for agent data

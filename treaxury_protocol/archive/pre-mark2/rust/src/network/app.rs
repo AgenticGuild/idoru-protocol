@@ -4,12 +4,12 @@ use tokio::sync::Mutex;
 use crate::core::agent::Agent;
 use crate::protocol::swarm::Swarm;
 
-pub struct IdoruApp {
+pub struct TreaxuryApp {
     swarm: Arc<Swarm>,
     agents: Arc<Mutex<Vec<Agent>>>,
 }
 
-impl IdoruApp {
+impl TreaxuryApp {
     pub fn new(swarm: Arc<Swarm>) -> Self {
         Self {
             swarm: swarm.clone(),
@@ -18,10 +18,10 @@ impl IdoruApp {
     }
 }
 
-impl eframe::App for IdoruApp {
+impl eframe::App for TreaxuryApp {
     fn update(&mut self, ctx: &egui::Context, _frame: &mut eframe::Frame) {
         egui::CentralPanel::default().show(ctx, |ui| {
-            ui.heading("Idoru Protocol - Agent Resonance");
+            ui.heading("Treaxury Protocol - Agent Resonance");
             
             // Button to run HPC step
             if ui.button("Run HPC Step").clicked() {

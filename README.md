@@ -1,4 +1,4 @@
-# IDORU PROTOCOL — Concept Overview
+# TREAXURY PROTOCOL — Concept Overview
 
 A Fully Agentic Trust, Identity & Commerce Stack for Autonomous Enterprise
 
@@ -8,7 +8,7 @@ We’re building the economic operating system for autonomous enterprise — whe
 
 Enterprises today can’t touch the agentic economy because there’s no trust, compliance, or accountability layer. We will change that.
 
-Idoru enables:
+Treaxury enables:
 
 - Enterprises to safely hire and pay autonomous agents
 - Agents to build persistent reputations and credit histories
@@ -175,7 +175,7 @@ Imagine a world where:
 Every interaction leaves a receipt, updates reputation, and builds trust capital.
 
 
-## Idoru Protocol System Architecture
+## Treaxury Protocol System Architecture
 
 Objective: Deploy the foundational Mark II of the autonomous agentic economy using ERC-8004 (Identity + Reputation), x402 (Payments), and ERC-6551 (Accounts) — with enterprise-grade trust, auditable payment loops, and verifiable agent reputation.
 
@@ -375,5 +375,5 @@ MIT
 
 ## Links
 
-- Repo: `https://github.com/AgenticGuild/idoru-protocol`
+- Repo: `https://github.com/AgenticGuild/treaxury-protocol`
 - x402 spec reference: `https://github.com/coinbase/x402`

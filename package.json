@@ -1,8 +1,8 @@
 {
-  "name": "idoru-protocol",
+  "name": "treaxury-protocol",
   "version": "2.0.0",
   "private": true,
-  "description": "Idoru Protocol Mark II — contracts, facilitator, SDKs, scripts, tests, CI",
+  "description": "Treaxury Protocol Mark II — contracts, facilitator, SDKs, scripts, tests, CI",
   "license": "MIT",
   "engines": {
     "node": ">=18"
@@ -57,5 +57,3 @@
     "hardhat": "^2.22.6"
   }
 }
-
-

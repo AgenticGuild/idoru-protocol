@@ -32,7 +32,7 @@ contract AgentIdentityV2 is ERC721URIStorage, Ownable, IERC5192 {
     event AgentRegistered(uint256 indexed id, address indexed owner, bytes32 kycAttestation);
     event AccountBound(uint256 indexed id, address indexed account4337);
 
-    constructor(address initialOwner) ERC721("IdoruAgent", "IDAGENT") Ownable(initialOwner) {}
+    constructor(address initialOwner) ERC721("TreaxuryAgent", "IDAGENT") Ownable(initialOwner) {}
 
     function register(address to, string memory tokenURI_, bytes32 kycAttestation_) external onlyOwner returns (uint256 id) {
         id = ++nextId;
